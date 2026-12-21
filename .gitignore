@@ -1,0 +1,12 @@
+# Konfigurasi lokal
+includes/config.php
+.env
+
+# File sementara
+*.log
+.DS_Store
+Thumbs.db
+
+# Folder development
+vendor/
+node_modules/
